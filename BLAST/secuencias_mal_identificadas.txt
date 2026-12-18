@@ -1,0 +1,7 @@
+# COI: más parecidas a otra especie que a su propia especie (identidad con las 520 secuencias de COI)
+OR413626
+OR906038
+OR906045
+OR906046
+PX245695
+PX245710

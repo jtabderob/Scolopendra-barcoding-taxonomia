@@ -1,0 +1,7 @@
+accesion	nombre_GenBank	mejor_resultado_otro_taxon	identidad_otro_taxon	sitios	mismo_estudio	mejor_resultado_misma_especie	identidad_misma_especie	decision
+OR413626	S. japonica	KX525636-643 S. mojiangica (nomen nudum), 8 secuencias	99.84-100%	632	no	MT178757 S. japonica	88.48%	conservar: mismo linaje que "S. mojiangica" (nombre no válido); caso taxonómico abierto
+OR906038	S. calcarata	OR906060 S. multidens; AB672738 S. multidens	98.37%; 98.03%	613; 609	sí; no	OR906042 S. calcarata	84.11%	excluir: probable S. multidens
+OR906045	S. dawydoffi	AB672738 S. multidens	99.51%	608	no	OR906046 S. dawydoffi (mismo estudio, también dudosa)	97.91%	excluir: probable S. multidens
+OR906046	S. dawydoffi	OR906068 S. multidens; AB672738 S. multidens	99.03%; 98.03%	621; 608	sí; no	OR906045 S. dawydoffi (mismo estudio, también dudosa)	97.91%	excluir: probable S. multidens
+PX245695	S. cataracta	KX525623-624 S. multidens; MT178754 S. multidens	97.09%; 96.24%	584; 585	no	PX245694 S. cataracta	88.36%	excluir: probable S. multidens
+PX245710	S. dawydoffi	OR906055 S. japonica	97.44%	585	no	OR906045 S. dawydoffi	89.57%	excluir: probable S. japonica (una sola referencia cercana)
