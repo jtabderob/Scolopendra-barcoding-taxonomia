@@ -1,0 +1,18 @@
+Marcador: COI   distancia: K2P   secuencias: 514
+Linaje = intersección de bPTP ∩ ASAP
+
+== Por especies (32 grupos) ==
+  con gap: 5   sin gap: 17   singletons: 10   NA: 0
+  intra: mediana 0.0736, máx 0.2575
+  inter: mínimo -0.0000, mediana 0.2069
+  fracción de pares intra > mínimo inter: 0.951
+  umbral sugerido (mínimo local): 0.0805
+  sin gap: S. cingulata (NN S. negrocapitis), S. mutilans (NN S. subspinipes), S. japonica (NN S. mojiangica), S. dehaani (NN S. subspinipes), S. subspinipes (NN S. mutilans), S. multidens (NN S. japonica), S. morsitans (NN S. cf_amazonica), S. pinguis (NN S. calcarata), S. calcarata (NN S. cataracta), S. mojiangica (NN S. japonica), S. hainanum (NN S. dawydoffi), S. cf_morsitans (NN S. morsitans), S. dawydoffi (NN S. hainanum), S. lufengia (NN S. multidens), S. cataracta (NN S. calcarata), S. negrocapitis (NN S. japonica), S. cf_amazonica (NN S. morsitans)
+
+== Por linajes (160 grupos) ==
+  con gap: 36   sin gap: 9   singletons: 115   NA: 0
+  intra: mediana 0.0124, máx 0.0922
+  inter: mínimo -0.0000, mediana 0.2041
+  fracción de pares intra > mínimo inter: 0.871
+  umbral sugerido (mínimo local): 0.0345
+  sin gap: L1 (NN L16), L3 (NN L4), L4 (NN L3), L6 (NN L29), L13 (NN L43), L19 (NN L97), L20 (NN L24), L24 (NN L20), L28 (NN L38)
